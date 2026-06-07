@@ -1,0 +1,4 @@
+# Runtime dependency, vendored into vendor/ by build.sh (never committed).
+# 3.4.0 is the last pure-Python pycantonese release; 4.0+ requires a compiled
+# Rust extension (rustling), which is impractical to ship cross-platform.
+pycantonese==3.4.0

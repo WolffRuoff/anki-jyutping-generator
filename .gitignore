@@ -1,0 +1,7 @@
+vendor/
+dist/
+__pycache__/
+*.pyc
+*.ankiaddon
+meta.json
+.DS_Store
